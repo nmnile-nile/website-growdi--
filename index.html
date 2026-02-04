@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowDi+ - แพลตฟอร์มความรู้และการให้คำปรึกษาสำหรับพ่อแม่เด็กพิเศษ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>GrowDi+</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#products">แพ็คเกจ E-book</a>
+                <a href="#consultation">บริการปรึกษา</a>
+                <a href="#testimonials">เรื่องราวลูกค้า</a>
+                <a href="#faq">คำถามที่ถามบ่อย</a>
+            </div>
+            <div class="nav-cta">
+                <a href="https://www.facebook.com/growdiplus" target="_blank" class="facebook-btn">
+                    <i class="fab fa-facebook"></i> ติดต่อเรา
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="fade-in">คุณไม่ได้เดินคนเดียว</h1>
+                    <h2 class="gradient-text fade-in">เรามีวิธีช่วยลูกออทิสติก ADHD พัฒนาการช้า</h2>
+                    <p class="fade-in">E-book และคำปรึกษาออนไลน์จากผู้เชี่ยวชาญด้านพัฒนาการเด็ก<br>ช่วยให้คุณเข้าใจลูก พัฒนาทักษะ และสร้างความสุขให้ครอบครัว</p>
+                    <a href="https://www.facebook.com/growdiplus" target="_blank" class="cta-button facebook-gradient fade-in">
+                        <i class="fab fa-facebook"></i> สอบถามและสั่งซื้อผ่าน Facebook
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-card">
+                        <i class="fas fa-user-md"></i>
+                        <p>จากผู้เชี่ยวชาญพัฒนาการเด็ก</p>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-home"></i>
+                        <p>เข้าใจง่าย ทำได้จริงที่บ้าน</p>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-headset"></i>
+                        <p>มีที่ปรึกษาตลอดเวลา</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Pain Points Section -->
+    <section class="pain-points" id="pain-points">
+        <div class="container">
+            <h2 class="section-title">เราเข้าใจดี...ว่าคุณกำลังเผชิญกับอะไร</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="icon-container">
+                        <i class="fas fa-thought-bubble"></i>
+                    </div>
+                    <h3>"ไม่รู้จะช่วยลูกยังไง"</h3>
+                    <p>ลูกมีพฤติกรรมที่ไม่เข้าใจ คุณรู้สึกสับสน และไม่แน่ใจว่าจะจัดการอย่างไร</p>
+                </div>
+                <div class="card">
+                    <div class="icon-container">
+                        <i class="far fa-clock"></i>
+                    </div>
+                    <h3>"ไม่มีเวลาเพียงพอ"</h3>
+                    <p>ชีวิตยุ่งกับการทำงาน ดูแลบ้าน พาลูกไปโรงเรียน แทบไม่มีเวลาให้ลูกเท่าที่ควร</p>
+                </div>
+                <div class="card">
+                    <div class="icon-container">
+                        <i class="fas fa-sad-tear"></i>
+                    </div>
+                    <h3>"รู้สึกล้มเหลว ทำอะไรก็ไม่ได้ผล"</h3>
+                    <p>ลองหาวิธีมาหลายอย่างแล้ว แต่ยังไม่เห็นการพัฒนาที่ชัดเจน ไม่รู้ว่าควรทำอะไรต่อ</p>
+                </div>
+                <div class="card">
+                    <div class="icon-container">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>"อยากช่วยที่บ้าน แต่ไม่มีความรู้"</h3>
+                    <p>คุณอยากช่วยลูกทุกวัน แต่ไม่รู้ว่ากิจกรรมไหนเหมาะสม วิธีไหนถูกต้อง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution" id="solution">
+        <div class="container">
+            <h2 class="section-title">GrowDi+ คือคำตอบ...ที่คุณรอคอย</h2>
+            <p class="section-subtitle">แพลตฟอร์มครบวงจร ที่รวมความรู้ วิธีการ และการให้คำปรึกษา ให้คุณช่วยลูกได้ทันที...แม้ไม่มีพื้นฐาน</p>
+            
+            <div class="bento-grid">
+                <div class="bento-card large-card">
+                    <div class="icon-container">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>E-book ที่ออกแบบเฉพาะเรื่อง</h3>
+                    <ul>
+                        <li>• Social Stories สำหรับทักษะสังคม</li>
+                        <li>• กิจกรรมพัฒนาสมอง เคลื่อนไหว อารมณ์</li>
+                        <li>• ภาษาง่าย มีรูปประกอบ ทำตามได้ทันที</li>
+                    </ul>
+                    <div class="preview-carousel">
+                        <img src="https://placehold.co/300x200/e5f3f2/4ecdc4?text=E-book+Page" alt="E-book Preview">
+                    </div>
+                </div>
+                
+                <div class="bento-card medium-card">
+                    <div class="icon-container">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>ปรึกษาฟรีผ่านแชท ไม่จำกัด</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> ถามปัญหาได้ทุกเรื่อง</li>
+                        <li><i class="fas fa-check"></i> ตอบกลับภายใน 24 ชม.</li>
+                        <li><i class="fas fa-check"></i> ไม่มีค่าใช้จ่ายเพิ่ม</li>
+                    </ul>
+                </div>
+                
+                <div class="bento-card medium-card">
+                    <div class="icon-container">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>ปรึกษาเสียงออนไลน์</h3>
+                    <ul>
+                        <li>• โทรคุยโดยตรง 30-60 นาที</li>
+                        <li>• วางแผนแก้ปัญหาเฉพาะ</li>
+                        <li>• จองตามสะดวก</li>
+                    </ul>
+                </div>
+                
+                <div class="bento-card small-card">
+                    <div class="icon-container">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>กิจกรรมใช้ของในบ้าน</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> ไม่ต้องซื้ออุปกรณ์แพง</li>
+                        <li><i class="fas fa-check"></i> ประยุกต์ได้จริง</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">แพ็คเกจที่พ่อแม่ไว้วางใจ</h2>
+            <p class="section-subtitle">เลือกแพ็คเกจที่เหมาะสมกับความต้องการของครอบครัว ทุกแพ็คเกจแถมฟรี ปรึกษาผ่านแชทไม่จำกัด</p>
+            
+            <div class="product-cards">
+                <!-- Product 1: Social Story Series Set -->
+                <div class="product-card featured">
+                    <div class="popular-badge">ยอดนิยม</div>
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x400/ffe5d9/ff6b6b?text=Social+Story+Series" alt="Social Story Series Set">
+                    </div>
+                    <div class="product-info">
+                        <h3>Social Story Series Set 40+</h3>
+                        <p>ชุดเรื่องราวสำหรับสอนทักษะสังคมครอบคลุมทุกด้าน</p>
+
+                        <div class="price-section">
+                            <span class="original-price">1,290 บาท</span>
+                            <span class="current-price">ลดเหลือ 890 บาท</span>
+                            <span class="save-badge">ประหยัด 400 บาท</span>
+                        </div>
+
+                        <div class="suitable-for">
+                            <i class="fas fa-child"></i> เหมาะสำหรับ: เด็กออทิสติก ADHD
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="content-overview">
+                            <h4>📖 ครอบคลุม 5 หมวดสำคัญ:</h4>
+                            <ul>
+                                <li>• กิจวัตรประจำวัน (10 เรื่อง)</li>
+                                <li>• ทักษะสังคม (10 เรื่อง)</li>
+                                <li>• จัดการอารมณ์ (8 เรื่อง)</li>
+                                <li>• สถานการณ์พิเศษ (10 เรื่อง)</li>
+                                <li>• เตรียมตัวเข้าโรงเรียน (6 เรื่อง)</li>
+                            </ul>
+                        </div>
+
+                        <ul class="benefits">
+                            <li><i class="fas fa-check-circle"></i> ภาพประกอบสีสัน เข้าใจง่าย</li>
+                            <li><i class="fas fa-check-circle"></i> ใช้สอนทักษะได้ทันที</li>
+                            <li><i class="fas fa-check-circle"></i> อ่านซ้ำได้ไม่จำกัด</li>
+                        </ul>
+
+                        <div class="gift-section">
+                            <h4>🎁 แถมฟรี: ปรึกษาผ่านแชทไม่จำกัด</h4>
+                        </div>
+
+                        <a href="https://www.facebook.com/growdiplus" target="_blank" class="cta-button facebook-gradient">
+                            <i class="fab fa-facebook"></i> สอบถามและสั่งซื้อ
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 2: E-book 65+ Solutions -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x400/4ecdc4/ffffff?text=E-book+65+" alt="E-book 65+ Solutions">
+                    </div>
+                    <div class="product-info">
+                        <h3>E-book ตัวช่วยรับมือ 65+ ปัญหาลูกรักเด็กพิเศษ</h3>
+                        <p>แนวทางครบถ้วนสำหรับครอบครัว</p>
+                        
+                        <div class="price-section">
+                            <span class="original-price">1,290 บาท</span>
+                            <span class="current-price">ลดเหลือ 890 บาท</span>
+                            <span class="save-badge">ประหยัด 400 บาท</span>
+                        </div>
+                        
+                        <div class="suitable-for">
+                            <i class="fas fa-child"></i> เหมาะสำหรับ: เด็กออทิสติก ADHD พัฒนาการช้า
+                        </div>
+                        
+                        <div class="divider"></div>
+                        
+                        <div class="content-overview">
+                            <h4>📖 ครอบคลุม 6 หมวดสำคัญ:</h4>
+                            <ul>
+                                <li>• จัดการอารมณ์และพฤติกรรม</li>
+                                <li>• การกินและการนอน</li>
+                                <li>• กิจวัตรประจำวัน</li>
+                                <li>• ทักษะทางสังคม</li>
+                                <li>• การสื่อสาร</li>
+                                <li>• เตรียมความพร้อมเข้าโรงเรียน</li>
+                            </ul>
+                        </div>
+                        
+                        <ul class="benefits">
+                            <li><i class="fas fa-check-circle"></i> 65+ แนวทางแก้ปัญหาเฉพาะจุด</li>
+                            <li><i class="fas fa-check-circle"></i> คำอธิบายทีละขั้นตอน</li>
+                            <li><i class="fas fa-check-circle"></i> เครื่องมือและแบบฟอร์มพร้อมใช้</li>
+                        </ul>
+                        
+                        <div class="gift-section">
+                            <h4>🎁 แถมฟรี: ปรึกษาผ่านแชทไม่จำกัด</h4>
+                        </div>
+                        
+                        <a href="https://www.facebook.com/growdiplus" target="_blank" class="cta-button facebook-gradient">
+                            <i class="fab fa-facebook"></i> สอบถามและสั่งซื้อ
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 3: Bundle Set -->
+                <div class="product-card premium">
+                    <div class="premium-badge">สุดคุ้ม</div>
+                    <div class="recommended-badge">แนะนำ</div>
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x400/ffd93d/2c3e50?text=Bundle+Set" alt="Bundle Set">
+                    </div>
+                    <div class="product-info">
+                        <h3>E-book 65+ ปัญหา + Social Stories 40+</h3>
+                        <p class="subtitle">💎 สองเล่มสุดปัง ครบทุกเรื่อง</p>
+                        
+                        <div class="price-section premium">
+                            <span class="original-price">2,580 บาท</span>
+                            <span class="current-price">ลดเหลือเพียง 1,490 บาท</span>
+                            <span class="save-badge large">ประหยัด 1,090 บาท!</span>
+                        </div>
+                        
+                        <div class="suitable-for">
+                            <i class="fas fa-child"></i> เหมาะสำหรับ: ครอบครัวที่ต้องการแนวทางครบชุด
+                        </div>
+                        
+                        <div class="divider"></div>
+                        
+                        <div class="content-overview">
+                            <h4>📖 ครอบคลุมทุกด้านชีวิต:</h4>
+                            <h5><strong>Social Story Series Set 40+ เรื่อง:</strong></h5>
+                            <ul>
+                                <li>• กิจวัตรประจำวัน • ทักษะสังคม</li>
+                                <li>• จัดการอารมณ์ • สถานการณ์พิเศษ</li>
+                                <li>• เตรียมตัวเข้าโรงเรียน</li>
+                            </ul>
+
+                            <h5><strong>E-book 65+ แนวทาง:</strong></h5>
+                            <ul>
+                                <li>• แก้ปัญหาพฤติกรรม • การกินและนอน</li>
+                                <li>• ทักษะสังคม • การสื่อสาร</li>
+                                <li>• พัฒนาการเด็ก</li>
+                            </ul>
+                        </div>
+                        
+                        <ul class="benefits enhanced">
+                            <li><i class="fas fa-check-circle"></i> ครบจบในชุดเดียว คุ้มที่สุด!</li>
+                            <li><i class="fas fa-check-circle"></i> มีเครื่องมือสอนและแนวทางแก้ปัญหา</li>
+                            <li><i class="fas fa-check-circle"></i> ใช้ได้ตลอดชีวิต</li>
+                        </ul>
+                        
+                        <div class="gift-section premium">
+                            <h4>🎁 แถมฟรี (มูลค่ารวมกว่า 1,200 บาท):</h4>
+                            <ul>
+                                <li>• ปรึกษาผ่านแชทไม่จำกัด ตลอดชีพ</li>
+                                <li>• Video Call ติดตามพัฒนาการ (30 นาที)</li>
+                                <li>• เอกสารเสริมพิเศษ 4 ชุด</li>
+                                <li>• อัปเดตเนื้อหาใหม่ฟรี</li>
+                            </ul>
+                        </div>
+                        
+                        <a href="https://www.facebook.com/growdiplus" target="_blank" class="cta-button premium-gradient">
+                            <i class="fab fa-facebook"></i> สอบถาม Bundle สุดคุ้ม
+                        </a>
+                        
+                        <div class="trust-badge">
+                            <i class="fas fa-star"></i> ครอบครัวกว่า 500+ ครอบครัวเลือกซื้อ
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Services -->
+    <section class="consultation" id="consultation">
+        <div class="container">
+            <h2 class="section-title">บริการปรึกษาออนไลน์ ตอบทุกคำถามของคุณ</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-container">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>ปรึกษาผ่านแชท</h3>
+                    <div class="free-badge">ฟรี!</div>
+                    
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> ถามปัญหาได้ไม่จำกัด</li>
+                        <li><i class="fas fa-check"></i> ตอบภายใน 24 ชั่วโมง</li>
+                        <li><i class="fas fa-check"></i> เหมาะสำหรับคำถามทั่วไป</li>
+                    </ul>
+                    
+                    <div class="highlight-section">
+                        <p>ฟรีสำหรับผู้ซื้อ E-book ทุกคน</p>
+                    </div>
+                    
+                    <a href="https://www.facebook.com/growdiplus" target="_blank" class="outline-button">
+                        <i class="fab fa-facebook"></i> เริ่มปรึกษาทาง Facebook
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="icon-container">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>ปรึกษาเสียงออนไลน์ 30 นาที</h3>
+                    <div class="price">599 บาท</div>
+                    
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> ปรึกษาปัญหาเฉพาะเจาะจง</li>
+                        <li><i class="fas fa-check"></i> สรุปการปรึกษาเป็นลายลักษณ์อักษร</li>
+                        <li><i class="fas fa-check"></i> จองเวลาได้ตามสะดวก</li>
+                    </ul>
+                    
+                    <a href="https://www.facebook.com/growdiplus" target="_blank" class="gradient-button">
+                        <i class="fab fa-facebook"></i> จองผ่าน Facebook
+                    </a>
+                </div>
+                
+                <div class="service-card featured">
+                    <div class="discount-badge">ประหยัด 15%</div>
+                    <div class="icon-container">
+                        <i class="fas fa-phone-volume"></i>
+                    </div>
+                    <h3>ปรึกษาเสียงออนไลน์ 60 นาที</h3>
+                    <div class="price">999 บาท</div>
+                    <div class="hourly-rate">เทียบเท่า 832 บาท/ชม.</div>
+                    
+                    <ul class="features enhanced">
+                        <li><i class="fas fa-check"></i> วางแผนพัฒนาครบวงจร</li>
+                        <li><i class="fas fa-check"></i> แผนพัฒนาเฉพาะบุคคล</li>
+                        <li><i class="fas fa-check"></i> กิจกรรมตัวอย่างพร้อมใช้</li>
+                        <li><i class="fas fa-check"></i> ติดตามผลต่อเนื่อง</li>
+                    </ul>
+                    
+                    <div class="highlight-section">
+                        <p><i class="fas fa-gem"></i> ผู้ซื้อ Bundle รับส่วนลด 20% = 719 บาท</p>
+                    </div>
+                    
+                    <a href="https://www.facebook.com/growdiplus" target="_blank" class="primary-gradient-button">
+                        <i class="fab fa-facebook"></i> จองแพ็กเกจพิเศษ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us" id="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">ทำไมพ่อแม่กว่า 1,000+ คนเลือกเรา</h2>
+            
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="icon-container">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>จากผู้เชี่ยวชาญจริง</h3>
+                    <p>ประสบการณ์กับเด็กพิเศษ หลากหลายสภาวะ</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="icon-container">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>เข้าใจง่าย ทำได้จริง</h3>
+                    <p>วิธีการที่ใช้งานได้จริงกับเด็กไทย บริบทไทย</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="icon-container">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>มีคนคอยช่วยตลอด</h3>
+                    <p>ปรึกษาฟรีผ่านแชท ไม่ต้องรอนาน</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="icon-container">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>คุ้มค่า ครบจบในที่เดียว</h3>
+                    <p>E-book + ปรึกษาฟรี + โทรคุยเมื่อต้องการ</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="icon-container">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>อัพเดทความรู้ใหม่</h3>
+                    <p>Content ใหม่เพิ่มเรื่อยๆ เรียนรู้ฟรีตลอดชีพ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">เรื่องราวจากพ่อแม่ที่มีเราเดินไปด้วย</h2>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"เหมือนมีเพื่อนคอยแนะนำตลอดเส้นทาง"</p>
+                    <p class="testimonial-text">"ตอนแรกไม่รู้จะเริ่มยังไง พอได้ E-book เหมือนมีคู่มือที่อธิบายทุกอย่าง ชัดเจน ค่อยๆ ทำไปทีละนิด บางวันก็รู้สึกท้อ แต่พอถามทางแชท ก็ได้กำลังใจ ได้คำแนะนำ รู้สึกว่าไม่ได้เดินคนเดียว ถึงจะใช้เวลานาน แต่ก็มั่นใจว่าเรากำลังเดินไปในทางที่ถูก"</p>
+                    <div class="author">— คุณแม่น้องกาย, 4 ขวบ</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"รู้สึกมีคนเข้าใจ มีคนคอยช่วย"</p>
+                    <p class="testimonial-text">"E-book อ่านแล้วเข้าใจง่ายมาก อธิบายว่าทำไมลูกถึงทำแบบนั้น ทำให้เราไม่โกรธลูกอีกต่อไป ที่ชอบที่สุดคือมีคนตอบคำถามได้ตลอด พอติดปัญหาก็ถามได้ เขาจะตอบเร็ว ให้กำลังใจ ถึงบางครั้งลูกก็ยังไม่ได้ แต่เรารู้ว่าต้องอดทน และมีคนคอยช่วยเราอยู่เสมอ"</p>
+                    <div class="author">— คุณพ่อน้องพีช, 6 ขวบ</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"ไม่รีบ ไม่เร่ง มีที่ปรึกษาเดินไปด้วย"</p>
+                    <p class="testimonial-text">"ชอบที่ E-book ไม่ได้บอกว่าต้องเห็นผลเร็ว แต่บอกว่าให้ทำต่อไปเรื่อยๆ ค่อยๆ ปรับ Social Story ก็เหมือนกัน อ่านซ้ำๆ ให้ลูกคุ้นเคย เราไม่เครียด ไม่รู้สึกกดดันว่าต้องเร็ว มีที่ปรึกษาคอยตอบคำถาม คอยให้กำลังใจตลอด รู้สึกอุ่นใจมาก"</p>
+                    <div class="author">— คุณแม่น้องมะลิ, 5 ขวบ</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"คู่มือที่เข้าใจเรา ไม่ใช่แค่ทฤษฎี"</p>
+                    <p class="testimonial-text">"ที่ผ่านมาอ่านข้อมูลเยอะแล้ว แต่ส่วนใหญ่เป็นทฤษฎี ไม่รู้จะเอามาใช้ยังไง แต่ GrowDi+ เหมือนมีคนเขียนมาจากประสบการณ์จริง เข้าใจว่าพ่อแม่เจออะไร มีปัญหาอะไร ทุกครั้งที่สงสัย ถามผ่านแชท ก็ได้คำตอบที่ตรงกับสถานการณ์เรา เหมือนมีเพื่อนที่เข้าใจและพร้อมช่วยเสมอ"</p>
+                    <div class="author">— คุณยายของหลานชาย, 6 ขวบ</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"ใช้เวลานาน แต่มีคนเดินไปด้วย ก็โอเค"</p>
+                    <p class="testimonial-text">"หลายเดือนแล้วที่เราเริ่มใช้ E-book กับ Social Stories บางวันลูกก็ยังไม่ได้ เราก็ท้อบ้าง แต่พอได้ปรึกษา ได้ฟังว่า 'ไม่เป็นไร ค่อยๆ ไป' ก็รู้สึกโล่งใจ มีคนคอยตอบคำถาม คอยบอกว่าทำดีแล้ว ให้ทำต่อไป รู้สึกว่ามีคนเดินไปด้วย ถึงจะช้า ถึงจะนาน แต่ก็ไม่โดดเดี่ยว"</p>
+                    <div class="author">— คุณแม่น้องปาล์ม, 3 ขวบ</div>
+                </div>
+            </div>
+            
+            <div class="carousel-nav">
+                <button class="nav-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="nav-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">คำถามที่ถามบ่อย</h2>
+            
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>E-book เหมาะกับเด็กอายุเท่าไหร่?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>E-book ของเราเหมาะสำหรับเด็กอายุ 2-12 ปี โดยสามารถปรับระดับกิจกรรมให้เหมาะสมกับพัฒนาการของแต่ละเด็กได้</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>ไม่มีพื้นฐาน ทำได้จริงไหม?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>ได้แน่นอน! E-book ของเราออกแบบมาให้เข้าใจง่าย ไม่ต้องมีพื้นฐานด้านพัฒนาการเด็กมาก่อน พร้อมคำอธิบายทีละขั้นตอน</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>ซื้อแล้วได้รับยังไง?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>หลังชำระเงินเรียบร้อย คุณจะได้รับลิงก์ดาวน์โหลดผ่านอีเมลภายใน 1 ชั่วโมง สามารถดาวน์โหลดและใช้งานได้ตลอดชีพ</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>ปรึกษาผ่านแชทฟรีจริงหรือ?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>ใช่ครับ/ค่ะ ผู้ซื้อ E-book ทุกท่านสามารถใช้บริการปรึกษาผ่านแชทได้ฟรีไม่จำกัดจำนวนครั้ง</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>การปรึกษาเสียงออนไลน์ต่างจากแชทยังไง?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>การปรึกษาเสียงออนไลน์เป็นการพูดคุยโดยตรงกับผู้เชี่ยวชาญในเวลาที่กำหนด สามารถอธิบายปัญหาได้ละเอียดและรับคำแนะนำเฉพาะเจาะจงมากขึ้น</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Social Story Series Set มีเรื่องอะไรบ้าง?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Social Story Series Set 40+ มีเรื่องราวครอบคลุม 5 หมวด ได้แก่ กิจวัตรประจำวัน, ทักษะสังคม, จัดการอารมณ์, สถานการณ์พิเศษ และเตรียมตัวเข้าโรงเรียน</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>E-book 65+ ครอบคลุมหัวข้ออะไร?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>E-book 65+ ครอบคลุม 6 หมวดสำคัญ ได้แก่ จัดการอารมณ์และพฤติกรรม, การกินและการนอน, กิจวัตรประจำวัน, ทักษะทางสังคม, การสื่อสาร และเตรียมความพร้อมเข้าโรงเรียน</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>ใช้เวลานานแค่ไหนถึงจะเห็นพัฒนาการ?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>การพัฒนาของเด็กแต่ละคนไม่เท่ากัน ขึ้นอยู่กับหลายปัจจัย อย่างไรก็ตาม หากทำอย่างต่อเนื่องและสม่ำเสมอ คุณจะเริ่มเห็นการเปลี่ยนแปลงใน 2-4 สัปดาห์</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="gradient-text">เริ่มต้นเดินทางกับเราวันนี้</h2>
+                <p>คุณไม่ต้องรีบ ไม่ต้องเร่ง แค่มีเพื่อนร่วมทางที่เข้าใจและพร้อมช่วย</p>
+                
+                <div class="glass-card">
+                    <h3>🎁 สั่งซื้อวันนี้ รับฟรี!</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> E-book "5 กิจกรรมเร่งพัฒนาสมอง" (มูลค่า 299 บาท)</li>
+                        <li><i class="fas fa-check-circle"></i> ปรึกษาผ่านแชทฟรี ไม่จำกัด ตลอดชีพ</li>
+                        <li><i class="fas fa-check-circle"></i> ส่วนลด 20% สำหรับการปรึกษาเสียงออนไลน์ครั้งแรก</li>
+                        <li><i class="fas fa-check-circle"></i> คูปองส่วนลด 20% สำหรับ E-book เล่มถัดไป</li>
+                    </ul>
+                </div>
+                
+                <a href="https://www.facebook.com/growdiplus" target="_blank" class="cta-button large facebook-gradient">
+                    <i class="fab fa-facebook"></i> สอบถามและสั่งซื้อผ่าน Facebook
+                </a>
+                
+                <a href="#products" class="secondary-link">หรือ ดูรายละเอียดแพ็คเกจก่อน</a>
+                
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <i class="fas fa-lock"></i> ชำระเงินปลอดภัย
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-envelope"></i> รับทันทีผ่าน Email
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-percentage"></i> รับประกันคืนเงิน 30 วัน
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-comments"></i> ปรึกษาฟรีตลอดชีพ
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>GrowDi+</h3>
+                    <p>แพลตฟอร์มความรู้และการให้คำปรึกษา สำหรับพ่อแม่เด็กพิเศษ โดยผู้เชี่ยวชาญด้านพัฒนาการเด็กมืออาชีพ</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>ติดต่อและสั่งซื้อ</h4>
+                    <a href="https://www.facebook.com/growdiplus" target="_blank" class="facebook-footer-btn">
+                        <i class="fab fa-facebook"></i> Facebook: GrowDi Plus
+                    </a>
+                    <p><i class="fas fa-envelope"></i> Email: growdiplus@gmail.com</p>
+                    <p><i class="fab fa-line"></i> Line: @growdiplus</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>ข้อมูลเพิ่มเติม</h4>
+                    <ul>
+                        <li><a href="#">เกี่ยวกับเรา</a></li>
+                        <li><a href="#products">แพ็คเกจทั้งหมด</a></li>
+                        <li><a href="#consultation">บริการปรึกษา</a></li>
+                        <li><a href="#testimonials">เรื่องราวลูกค้า</a></li>
+                        <li><a href="#faq">คำถามที่ถามบ่อย</a></li>
+                        <li><a href="#">นโยบายการคืนเงิน</a></li>
+                        <li><a href="#">เงื่อนไขการใช้งาน</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 GrowDi+. สงวนลิขสิทธิ์ทุกประการ</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
